@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Behavior"
+  short_description: "Define product behavior and pass/fail checks"
+  default_prompt: "Use $product-behavior to turn this product idea into simple rules and checks."

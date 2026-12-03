@@ -47,3 +47,21 @@ For a chat app without skill support, attach [SKILL.md](skills/microtool-discove
 > Use microtool-discovery to audit [tool URL] for US searches. Find its keyword group, run the nine checks, and show the evidence behind your verdict.
 
 Each candidate gets a verdict. **BUILD** means all nine checks passed. **REJECT** means at least one failed. **INVESTIGATE** means no check failed, but some evidence is missing or only partly supports the idea.
+
+## Product Behavior
+
+[Product Behavior](skills/product-behavior/SKILL.md) turns a product goal into simple rules and pass/fail checks. It picks only the patterns that fit and skips them when none are needed.
+
+### Install
+
+From your project folder, run this command with GitHub access to this private repo:
+
+```sh
+npx skills add gautamkumar1/my-skills --skill product-behavior
+```
+
+### Use
+
+> Use product-behavior to make this settings page easier to use. Give me ideas only, in simple English, and a check for each idea.
+
+In a chat without skill support, attach [SKILL.md](skills/product-behavior/SKILL.md) and the [pattern guide](skills/product-behavior/references/patterns.md).
